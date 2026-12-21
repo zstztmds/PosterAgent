@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "SP1",
+    "group": "同类商品 · 促销",
+    "theme": "追剧零食",
+    "question": "周五晚上想发一张零食限时促销封面，给窝在沙发上追剧的人看。热闹一点，别排成商品清单。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "promotion",
+        "campaign_ids": [
+          "112",
+          "113",
+          "114",
+          "115"
+        ]
+      },
+      "output": "cover",
+      "preference": "周五晚上想发一张零食限时促销封面，给窝在沙发上追剧的人看。热闹一点，别排成商品清单。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "50",
+        "name": "乐事黄瓜味薯片",
+        "category": "休闲零食",
+        "specs": [
+          "清爽黄瓜味",
+          "酥脆马铃薯片",
+          "净含量 70g",
+          "绿色袋装"
+        ],
+        "image_ref": "snack-lays-cucumber-70.jpg",
+        "original_price_yuan": "6.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "4.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "51",
+        "name": "大白兔奶糖",
+        "category": "休闲零食",
+        "specs": [
+          "经典奶香",
+          "软韧口感",
+          "净含量 227g",
+          "红白蓝兔子包装"
+        ],
+        "image_ref": "snack-white-rabbit-227.png",
+        "original_price_yuan": "23.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "18.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "52",
+        "name": "旺旺仙贝",
+        "category": "休闲零食",
+        "specs": [
+          "经典原味",
+          "酥脆米饼",
+          "净含量 112g",
+          "独立小包装"
+        ],
+        "image_ref": "snack-senbei-112.jpg",
+        "original_price_yuan": "10.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "8.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "53",
+        "name": "旺旺雪饼",
+        "category": "休闲零食",
+        "specs": [
+          "香甜糖霜",
+          "松脆米饼",
+          "净含量 150g",
+          "透明袋装"
+        ],
+        "image_ref": "snack-shelly-150.jpg",
+        "original_price_yuan": "12.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "9.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      }
+    ]
+  },
+  {
+    "id": "SH1",
+    "group": "同类商品 · 节日",
+    "theme": "追剧零食",
+    "question": "春节家里来了客人，茶几上摆着一盘大家随手拿的零食。想要有年味的拜年封面，不写折扣。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "holiday",
+        "holiday": "春节",
+        "product_ids": [
+          "50",
+          "51",
+          "52",
+          "53"
+        ]
+      },
+      "output": "cover",
+      "preference": "春节家里来了客人，茶几上摆着一盘大家随手拿的零食。想要有年味的拜年封面，不写折扣。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "50",
+        "name": "乐事黄瓜味薯片",
+        "category": "休闲零食",
+        "specs": [
+          "清爽黄瓜味",
+          "酥脆马铃薯片",
+          "净含量 70g",
+          "绿色袋装"
+        ],
+        "image_ref": "snack-lays-cucumber-70.jpg",
+        "original_price_yuan": "6.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "51",
+        "name": "大白兔奶糖",
+        "category": "休闲零食",
+        "specs": [
+          "经典奶香",
+          "软韧口感",
+          "净含量 227g",
+          "红白蓝兔子包装"
+        ],
+        "image_ref": "snack-white-rabbit-227.png",
+        "original_price_yuan": "23.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "52",
+        "name": "旺旺仙贝",
+        "category": "休闲零食",
+        "specs": [
+          "经典原味",
+          "酥脆米饼",
+          "净含量 112g",
+          "独立小包装"
+        ],
+        "image_ref": "snack-senbei-112.jpg",
+        "original_price_yuan": "10.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "53",
+        "name": "旺旺雪饼",
+        "category": "休闲零食",
+        "specs": [
+          "香甜糖霜",
+          "松脆米饼",
+          "净含量 150g",
+          "透明袋装"
+        ],
+        "image_ref": "snack-shelly-150.jpg",
+        "original_price_yuan": "12.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      }
+    ]
+  },
+  {
+    "id": "SP2",
+    "group": "同类商品 · 促销",
+    "theme": "海鲜家宴",
+    "question": "这批海鲜做限时促销，主打半壳生蚝不用自己撬壳。让人一眼想到周末在家烤生蚝，标题不超过八个字。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "promotion",
+        "campaign_ids": [
+          "118",
+          "119",
+          "120",
+          "122"
+        ]
+      },
+      "output": "cover",
+      "preference": "这批海鲜做限时促销，主打半壳生蚝不用自己撬壳。让人一眼想到周末在家烤生蚝，标题不超过八个字。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "56",
+        "name": "半壳生蚝",
+        "category": "海鲜水产",
+        "specs": [
+          "12 只装",
+          "半壳开蚝",
+          "适合蒜蓉烤制或清蒸",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-oyster.webp",
+        "original_price_yuan": "59.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "39.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "57",
+        "name": "去壳虾仁",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 400g",
+          "去头去壳去尾",
+          "适合滑蛋或清炒",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-shrimp.png",
+        "original_price_yuan": "49.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "35.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "58",
+        "name": "去皮鱿鱼筒",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 500g",
+          "去皮去内脏",
+          "可切圈或切花爆炒",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-squid.webp",
+        "original_price_yuan": "36.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "26.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "60",
+        "name": "冷冻扇贝柱",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 300g",
+          "去壳取肉",
+          "适合黄油煎制或煮粥",
+          "冷冻保存"
+        ],
+        "image_ref": "market-scallop.jpg",
+        "original_price_yuan": "58.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "43.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      }
+    ]
+  },
+  {
+    "id": "SH2",
+    "group": "同类商品 · 节日",
+    "theme": "海鲜家宴",
+    "question": "做张中秋海鲜家宴封面。希望看到一家人围桌夹菜的感觉，用圆桌呼应团圆，别画月饼。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "holiday",
+        "holiday": "中秋节",
+        "product_ids": [
+          "56",
+          "57",
+          "58",
+          "60"
+        ]
+      },
+      "output": "cover",
+      "preference": "做张中秋海鲜家宴封面。希望看到一家人围桌夹菜的感觉，用圆桌呼应团圆，别画月饼。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "56",
+        "name": "半壳生蚝",
+        "category": "海鲜水产",
+        "specs": [
+          "12 只装",
+          "半壳开蚝",
+          "适合蒜蓉烤制或清蒸",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-oyster.webp",
+        "original_price_yuan": "59.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "57",
+        "name": "去壳虾仁",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 400g",
+          "去头去壳去尾",
+          "适合滑蛋或清炒",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-shrimp.png",
+        "original_price_yuan": "49.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "58",
+        "name": "去皮鱿鱼筒",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 500g",
+          "去皮去内脏",
+          "可切圈或切花爆炒",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-squid.webp",
+        "original_price_yuan": "36.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "60",
+        "name": "冷冻扇贝柱",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 300g",
+          "去壳取肉",
+          "适合黄油煎制或煮粥",
+          "冷冻保存"
+        ],
+        "image_ref": "market-scallop.jpg",
+        "original_price_yuan": "58.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      }
+    ]
+  },
+  {
+    "id": "SP3",
+    "group": "同类商品 · 促销",
+    "theme": "缤纷水果",
+    "question": "水果促销想走清爽路线，主推草莓。用红色果实和绿蒂做视觉重点，画面只留一句短标题，不标单价。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "promotion",
+        "campaign_ids": [
+          "124",
+          "125",
+          "126",
+          "127"
+        ]
+      },
+      "output": "cover",
+      "preference": "水果促销想走清爽路线，主推草莓。用红色果实和绿蒂做视觉重点，画面只留一句短标题，不标单价。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "62",
+        "name": "粉红佳人苹果",
+        "category": "新鲜水果",
+        "specs": [
+          "净重 1kg",
+          "粉红果皮",
+          "果肉脆爽",
+          "酸甜口感"
+        ],
+        "image_ref": "market-apple.jpg",
+        "original_price_yuan": "26.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "19.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "63",
+        "name": "鲜摘蓝莓",
+        "category": "新鲜水果",
+        "specs": [
+          "每盒 125g",
+          "蓝紫色果实",
+          "小盒装",
+          "可搭配酸奶和燕麦"
+        ],
+        "image_ref": "market-blueberry.jpg",
+        "original_price_yuan": "19.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "14.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "64",
+        "name": "鲜红草莓",
+        "category": "新鲜水果",
+        "specs": [
+          "每盒 250g",
+          "红色果实",
+          "带绿蒂",
+          "适合蛋糕装饰或鲜食"
+        ],
+        "image_ref": "market-strawberry.jpg",
+        "original_price_yuan": "32.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "24.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "65",
+        "name": "香甜香蕉",
+        "category": "新鲜水果",
+        "specs": [
+          "净重 1kg",
+          "黄皮香蕉",
+          "香甜软糯",
+          "适合早餐或奶昔"
+        ],
+        "image_ref": "market-banana.jpg",
+        "original_price_yuan": "12.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "8.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      }
+    ]
+  },
+  {
+    "id": "SH3",
+    "group": "同类商品 · 节日",
+    "theme": "缤纷水果",
+    "question": "六一想给小朋友做张水果节日封面，把水果拼成一张笑脸，俏皮一点，别放卡通人物。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "holiday",
+        "holiday": "儿童节",
+        "product_ids": [
+          "62",
+          "63",
+          "64",
+          "65"
+        ]
+      },
+      "output": "cover",
+      "preference": "六一想给小朋友做张水果节日封面，把水果拼成一张笑脸，俏皮一点，别放卡通人物。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "62",
+        "name": "粉红佳人苹果",
+        "category": "新鲜水果",
+        "specs": [
+          "净重 1kg",
+          "粉红果皮",
+          "果肉脆爽",
+          "酸甜口感"
+        ],
+        "image_ref": "market-apple.jpg",
+        "original_price_yuan": "26.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "63",
+        "name": "鲜摘蓝莓",
+        "category": "新鲜水果",
+        "specs": [
+          "每盒 125g",
+          "蓝紫色果实",
+          "小盒装",
+          "可搭配酸奶和燕麦"
+        ],
+        "image_ref": "market-blueberry.jpg",
+        "original_price_yuan": "19.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "64",
+        "name": "鲜红草莓",
+        "category": "新鲜水果",
+        "specs": [
+          "每盒 250g",
+          "红色果实",
+          "带绿蒂",
+          "适合蛋糕装饰或鲜食"
+        ],
+        "image_ref": "market-strawberry.jpg",
+        "original_price_yuan": "32.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "65",
+        "name": "香甜香蕉",
+        "category": "新鲜水果",
+        "specs": [
+          "净重 1kg",
+          "黄皮香蕉",
+          "香甜软糯",
+          "适合早餐或奶昔"
+        ],
+        "image_ref": "market-banana.jpg",
+        "original_price_yuan": "12.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      }
+    ]
+  },
+  {
+    "id": "MP1",
+    "group": "混合商品 · 促销",
+    "theme": "海鲜配水果",
+    "question": "海鲜和柠檬一起做促销。想看到柠檬汁挤到烤鱼上的瞬间，让人看了有食欲，别写成买鱼送柠檬。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "promotion",
+        "campaign_ids": [
+          "121",
+          "123",
+          "118",
+          "129"
+        ]
+      },
+      "output": "cover",
+      "preference": "海鲜和柠檬一起做促销。想看到柠檬汁挤到烤鱼上的瞬间，让人看了有食欲，别写成买鱼送柠檬。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "59",
+        "name": "整条黄花鱼",
+        "category": "海鲜水产",
+        "specs": [
+          "单条装 400–500g",
+          "整鱼带皮",
+          "适合清蒸或红烧",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-croaker.webp",
+        "original_price_yuan": "42.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "32.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "61",
+        "name": "巴沙鱼柳",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 500g",
+          "去皮鱼柳",
+          "适合切片煮酸菜鱼",
+          "冷冻保存"
+        ],
+        "image_ref": "market-basa.jpg",
+        "original_price_yuan": "29.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "21.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "56",
+        "name": "半壳生蚝",
+        "category": "海鲜水产",
+        "specs": [
+          "12 只装",
+          "半壳开蚝",
+          "适合蒜蓉烤制或清蒸",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-oyster.webp",
+        "original_price_yuan": "59.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "39.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "67",
+        "name": "黄柠檬",
+        "category": "新鲜水果",
+        "specs": [
+          "净重 500g",
+          "黄色果皮",
+          "清酸果香",
+          "适合泡水或海鲜调味"
+        ],
+        "image_ref": "market-lemon.jpg",
+        "original_price_yuan": "14.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "9.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      }
+    ]
+  },
+  {
+    "id": "MH1",
+    "group": "混合商品 · 节日",
+    "theme": "海鲜配水果",
+    "question": "端午家宴想换个主角，用黄花鱼和柠檬做一张节日封面。用粽叶的绿色点出端午，不要把粽子当成在售商品。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "holiday",
+        "holiday": "端午节",
+        "product_ids": [
+          "59",
+          "61",
+          "56",
+          "67"
+        ]
+      },
+      "output": "cover",
+      "preference": "端午家宴想换个主角，用黄花鱼和柠檬做一张节日封面。用粽叶的绿色点出端午，不要把粽子当成在售商品。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "59",
+        "name": "整条黄花鱼",
+        "category": "海鲜水产",
+        "specs": [
+          "单条装 400–500g",
+          "整鱼带皮",
+          "适合清蒸或红烧",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-croaker.webp",
+        "original_price_yuan": "42.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "61",
+        "name": "巴沙鱼柳",
+        "category": "海鲜水产",
+        "specs": [
+          "净含量 500g",
+          "去皮鱼柳",
+          "适合切片煮酸菜鱼",
+          "冷冻保存"
+        ],
+        "image_ref": "market-basa.jpg",
+        "original_price_yuan": "29.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "56",
+        "name": "半壳生蚝",
+        "category": "海鲜水产",
+        "specs": [
+          "12 只装",
+          "半壳开蚝",
+          "适合蒜蓉烤制或清蒸",
+          "冷冻保存"
+        ],
+        "image_ref": "seafood-oyster.webp",
+        "original_price_yuan": "59.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "67",
+        "name": "黄柠檬",
+        "category": "新鲜水果",
+        "specs": [
+          "净重 500g",
+          "黄色果皮",
+          "清酸果香",
+          "适合泡水或海鲜调味"
+        ],
+        "image_ref": "market-lemon.jpg",
+        "original_price_yuan": "14.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      }
+    ]
+  },
+  {
+    "id": "MP2",
+    "group": "混合商品 · 促销",
+    "theme": "水果配乳品",
+    "question": "这次促销面向赶早班的上班族。把蓝莓、酸奶和牛油果放在同一张早餐桌上，清晨自然光，标题短一点。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "promotion",
+        "campaign_ids": [
+          "125",
+          "128",
+          "130",
+          "131"
+        ]
+      },
+      "output": "cover",
+      "preference": "这次促销面向赶早班的上班族。把蓝莓、酸奶和牛油果放在同一张早餐桌上，清晨自然光，标题短一点。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "63",
+        "name": "鲜摘蓝莓",
+        "category": "新鲜水果",
+        "specs": [
+          "每盒 125g",
+          "蓝紫色果实",
+          "小盒装",
+          "可搭配酸奶和燕麦"
+        ],
+        "image_ref": "market-blueberry.jpg",
+        "original_price_yuan": "19.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "14.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "66",
+        "name": "哈斯牛油果",
+        "category": "新鲜水果",
+        "specs": [
+          "3 个装",
+          "粗糙果皮",
+          "成熟后果肉绵密",
+          "适合抹吐司或拌沙拉"
+        ],
+        "image_ref": "market-avocado.jpg",
+        "original_price_yuan": "29.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "22.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "68",
+        "name": "安佳全脂纯牛奶",
+        "category": "乳制品",
+        "specs": [
+          "每盒 1L",
+          "常温纯牛奶",
+          "全脂奶香",
+          "适合早餐或调制咖啡"
+        ],
+        "image_ref": "market-milk.png",
+        "original_price_yuan": "18.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "13.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "69",
+        "name": "安佳草莓覆盆子希腊酸奶",
+        "category": "乳制品",
+        "specs": [
+          "4 杯装",
+          "草莓与覆盆子风味",
+          "质地浓稠",
+          "冷藏保存"
+        ],
+        "image_ref": "market-yogurt.png",
+        "original_price_yuan": "39.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "29.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      }
+    ]
+  },
+  {
+    "id": "MH2",
+    "group": "混合商品 · 节日",
+    "theme": "水果配乳品",
+    "question": "母亲节想做一张给妈妈准备早餐的封面，画面里有一只手把蓝莓酸奶递给妈妈。温柔日常，别写促销口号。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "holiday",
+        "holiday": "母亲节",
+        "product_ids": [
+          "63",
+          "66",
+          "68",
+          "69"
+        ]
+      },
+      "output": "cover",
+      "preference": "母亲节想做一张给妈妈准备早餐的封面，画面里有一只手把蓝莓酸奶递给妈妈。温柔日常，别写促销口号。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "63",
+        "name": "鲜摘蓝莓",
+        "category": "新鲜水果",
+        "specs": [
+          "每盒 125g",
+          "蓝紫色果实",
+          "小盒装",
+          "可搭配酸奶和燕麦"
+        ],
+        "image_ref": "market-blueberry.jpg",
+        "original_price_yuan": "19.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "66",
+        "name": "哈斯牛油果",
+        "category": "新鲜水果",
+        "specs": [
+          "3 个装",
+          "粗糙果皮",
+          "成熟后果肉绵密",
+          "适合抹吐司或拌沙拉"
+        ],
+        "image_ref": "market-avocado.jpg",
+        "original_price_yuan": "29.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "68",
+        "name": "安佳全脂纯牛奶",
+        "category": "乳制品",
+        "specs": [
+          "每盒 1L",
+          "常温纯牛奶",
+          "全脂奶香",
+          "适合早餐或调制咖啡"
+        ],
+        "image_ref": "market-milk.png",
+        "original_price_yuan": "18.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "69",
+        "name": "安佳草莓覆盆子希腊酸奶",
+        "category": "乳制品",
+        "specs": [
+          "4 杯装",
+          "草莓与覆盆子风味",
+          "质地浓稠",
+          "冷藏保存"
+        ],
+        "image_ref": "market-yogurt.png",
+        "original_price_yuan": "39.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      }
+    ]
+  },
+  {
+    "id": "MP3",
+    "group": "混合商品 · 促销",
+    "theme": "零食配乳品",
+    "question": "给周末在家做甜品的人发一张烘焙囤货促销封面。突出烟熏巴旦木的香脆和奶油奶酪的绵滑，别把原料写成成品蛋糕在卖。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "promotion",
+        "campaign_ids": [
+          "116",
+          "117",
+          "132",
+          "133",
+          "134",
+          "135"
+        ]
+      },
+      "output": "cover",
+      "preference": "给周末在家做甜品的人发一张烘焙囤货促销封面。突出烟熏巴旦木的香脆和奶油奶酪的绵滑，别把原料写成成品蛋糕在卖。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "54",
+        "name": "格力高百奇巧克力棒",
+        "category": "休闲零食",
+        "specs": [
+          "巧克力味涂层",
+          "细长饼干棒",
+          "净含量 55g",
+          "红色盒装"
+        ],
+        "image_ref": "snack-pocky-55.jpg",
+        "original_price_yuan": "8.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "6.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "55",
+        "name": "烟熏巴旦木",
+        "category": "休闲零食",
+        "specs": [
+          "净含量 250g",
+          "烟熏风味",
+          "整粒香脆",
+          "适合下午茶分享"
+        ],
+        "image_ref": "market-almond.png",
+        "original_price_yuan": "32.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "25.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "70",
+        "name": "安佳有盐黄油",
+        "category": "乳制品",
+        "specs": [
+          "净含量 500g",
+          "块状有盐黄油",
+          "适合煎制扇贝或涂抹热面包"
+        ],
+        "image_ref": "market-butter.png",
+        "original_price_yuan": "62.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "49.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "71",
+        "name": "安佳原味奶油奶酪",
+        "category": "乳制品",
+        "specs": [
+          "净含量 250g",
+          "原味奶油奶酪",
+          "细腻绵滑",
+          "适合制作芝士蛋糕"
+        ],
+        "image_ref": "market-cheese.png",
+        "original_price_yuan": "33.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "26.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "72",
+        "name": "安佳鲜奶油",
+        "category": "乳制品",
+        "specs": [
+          "每瓶 300mL",
+          "液态鲜奶油",
+          "可打发",
+          "适合蛋糕裱花或奶油浓汤"
+        ],
+        "image_ref": "market-cream.png",
+        "original_price_yuan": "29.90",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "22.90",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "73",
+        "name": "安佳全脂奶粉",
+        "category": "乳制品",
+        "specs": [
+          "每袋 1kg",
+          "全脂奶粉",
+          "袋装",
+          "适合冲调或烘焙"
+        ],
+        "image_ref": "market-powder.png",
+        "original_price_yuan": "109.00",
+        "selling_price_yuan": null,
+        "campaign_name": "限时秒杀",
+        "offer_yuan": "89.00",
+        "period": "2026-12-18 21:11:37 至 2027-01-17 21:11:37"
+      }
+    ]
+  },
+  {
+    "id": "MH3",
+    "group": "混合商品 · 节日",
+    "theme": "零食配乳品",
+    "question": "想做张圣诞烘焙封面，用巧克力棒和打发的奶油搭一棵小圣诞树。要有手作感，不要圣诞老人，也不写价格。",
+    "request": {
+      "brief": {
+        "shop_id": "market",
+        "poster_type": "holiday",
+        "holiday": "圣诞节",
+        "product_ids": [
+          "54",
+          "55",
+          "70",
+          "71",
+          "72",
+          "73"
+        ]
+      },
+      "output": "cover",
+      "preference": "想做张圣诞烘焙封面，用巧克力棒和打发的奶油搭一棵小圣诞树。要有手作感，不要圣诞老人，也不写价格。",
+      "use_ecom_skills": true
+    },
+    "products": [
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "54",
+        "name": "格力高百奇巧克力棒",
+        "category": "休闲零食",
+        "specs": [
+          "巧克力味涂层",
+          "细长饼干棒",
+          "净含量 55g",
+          "红色盒装"
+        ],
+        "image_ref": "snack-pocky-55.jpg",
+        "original_price_yuan": "8.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "55",
+        "name": "烟熏巴旦木",
+        "category": "休闲零食",
+        "specs": [
+          "净含量 250g",
+          "烟熏风味",
+          "整粒香脆",
+          "适合下午茶分享"
+        ],
+        "image_ref": "market-almond.png",
+        "original_price_yuan": "32.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "70",
+        "name": "安佳有盐黄油",
+        "category": "乳制品",
+        "specs": [
+          "净含量 500g",
+          "块状有盐黄油",
+          "适合煎制扇贝或涂抹热面包"
+        ],
+        "image_ref": "market-butter.png",
+        "original_price_yuan": "62.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "71",
+        "name": "安佳原味奶油奶酪",
+        "category": "乳制品",
+        "specs": [
+          "净含量 250g",
+          "原味奶油奶酪",
+          "细腻绵滑",
+          "适合制作芝士蛋糕"
+        ],
+        "image_ref": "market-cheese.png",
+        "original_price_yuan": "33.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "72",
+        "name": "安佳鲜奶油",
+        "category": "乳制品",
+        "specs": [
+          "每瓶 300mL",
+          "液态鲜奶油",
+          "可打发",
+          "适合蛋糕裱花或奶油浓汤"
+        ],
+        "image_ref": "market-cream.png",
+        "original_price_yuan": "29.90",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      },
+      {
+        "shop_name": "四季鲜选生活馆",
+        "product_id": "73",
+        "name": "安佳全脂奶粉",
+        "category": "乳制品",
+        "specs": [
+          "每袋 1kg",
+          "全脂奶粉",
+          "袋装",
+          "适合冲调或烘焙"
+        ],
+        "image_ref": "market-powder.png",
+        "original_price_yuan": "109.00",
+        "selling_price_yuan": null,
+        "campaign_name": "",
+        "offer_yuan": null,
+        "period": ""
+      }
+    ]
+  }
+]

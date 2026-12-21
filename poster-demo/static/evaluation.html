@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>封面评测 · 海报工坊</title>
+<link rel="stylesheet" href="/static/studio.css">
+<link rel="stylesheet" href="/static/evaluation.css">
+<script defer src="/static/evaluation.js?v=3"></script>
+</head>
+<body>
+<header class="appbar">
+<a class="brand" href="/"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="7" width="25" height="30" rx="6" transform="rotate(-12 1 7)" fill="#a0aeff"/><rect x="10" y="3" width="27" height="33" rx="6" fill="#455aff"/><path d="M22 8Q23 19 33 20Q23 21 22 31Q21 21 12 20Q21 19 22 8M31 6Q31 11 36 11Q31 11 31 16Q31 11 26 11Q31 11 31 6" fill="white"/></svg>海报工坊</a>
+<span class="crumb">开发者评测</span>
+<div class="spacer"></div>
+<a class="back" href="/#developer">← 开发者中心</a>
+</header>
+<div class="frame">
+<div class="top"><h1>封面评测</h1><select id="history" aria-label="评测记录"><option value="">新建评测</option></select></div>
+<div role="alert" id="error" hidden></div>
+<div class="columns">
+<section class="settings panel">
+<h2>评测设置</h2>
+<div class="switch" role="group" aria-label="评测方式"><button id="single" aria-pressed="true">独立评分</button><button id="pair" aria-pressed="false">A/B 盲评</button></div>
+<p class="hint" id="guide"></p>
+<div class="row"><h3>选择封面</h3><button class="link" id="clear">清空</button></div>
+<label class="consent"><input type="checkbox" id="private">包含本账号的私有作品</label>
+<div id="samples"></div>
+<div class="bottom">
+<div class="row"><span>评审模型</span><b id="model">读取中…</b></div>
+<p class="hint" id="cost"></p>
+<button class="primary" id="start" disabled>开始评测</button>
+</div>
+</section>
+<section id="preview" class="panel mainPanel">
+<div class="row"><h2>评测输入</h2><span class="tag" id="count">未选择</span></div>
+<div id="content" aria-live="polite"></div>
+<div class="rubric"><h3>评分权重</h3><div id="weights"></div></div>
+</section>
+<section id="report" class="panel mainPanel" hidden>
+<div class="row"><h2>评测报告</h2><button class="link" id="new">新建评测</button></div>
+<div id="scores" aria-live="polite"></div>
+</section>
+</div>
+</div>
+<dialog id="confirm"><h2>确认发起评测</h2><p id="notice"></p><div class="row"><button id="cancel">取消</button><button class="primary" id="send">确认评测</button></div></dialog>
+<dialog id="zoom"><button aria-label="关闭预览" id="close">×</button><img alt="封面大图" id="full"></dialog>
+</body></html>

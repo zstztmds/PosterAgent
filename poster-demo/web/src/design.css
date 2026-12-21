@@ -1,0 +1,97 @@
+/* Shared studio styles are served locally alongside the existing evaluation page. */
+:root{--blue:#006cdb;--soft:#eaf4ff;--ink:#1d1d1f;--line:#e3e5e8;--dim:#70747c;--bar:62px;background:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.appbar{background:rgba(255,255,255,.94);height:var(--bar);padding:0 26px}
+.brand{letter-spacing:-.5px;font-size:18px;font-weight:650}
+.logo{width:29px;height:29px;border-radius:9px;background:linear-gradient(145deg,#3ca5ff,#0061d2);display:inline-grid;place-items:center;box-shadow:inset 0 1px 2px #fff6}
+.logo:before{content:"";width:18px;height:18px;background:white;clip-path:polygon(50% 0,64% 35%,100% 50%,64% 64%,50% 100%,36% 64%,0 50%,36% 35%)}
+#tabs{gap:4px;align-items:center;margin-left:24px}
+#tabs button,#evalLink{height:34px;border-radius:20px;padding:0 14px;font-size:14px;color:#49494f}
+#tabs button.active,#tabs button:hover,#evalLink:hover{color:var(--ink);background:#f0f1f4}
+#tabs button.active:after{display:none}
+#shopLabel i{color:var(--blue);background:var(--soft)}
+#canvas{background:radial-gradient(ellipse at 50% 42%,#fff 0,#f3f4f6 65%,#eeeff2 100%)}
+#badge{background:#e5e7eb;color:#555960}
+#draft{border-radius:4px;box-shadow:0 14px 36px #151f3320,0 2px 6px #151f3315}
+.zoom,#actions{border-radius:16px;box-shadow:0 2px 8px #12162208}
+.options,.segment{display:flex;background:#eff0f3;padding:3px;border-radius:11px;gap:2px}
+.options button,.segment>*{border:0;flex:1;min-height:33px;border-radius:8px;font-size:13px;color:#52555b;white-space:nowrap}
+.segment>*{padding:0 18px}
+.options button[aria-pressed=true],.segment button[aria-pressed=true]{background:white;color:var(--ink);font-weight:600;box-shadow:0 1px 4px #13151c21}
+.pick{border-color:var(--line);border-radius:12px}
+.pick:has(:checked){background:#f3f9ff;border-color:var(--blue);box-shadow:0 0 0 .3px var(--blue)}
+.pick input{border-radius:50%}.pick strong{color:#b84421}
+#generate,.primary{background:#0071e3;border-radius:14px;box-shadow:none;font-weight:550}
+.primary:hover,#generate:hover{background:#0077ed}
+#mallPilot{background:#f6f7f9;border:0;border-radius:12px;padding:10px 12px}
+#mallPilot label{font-weight:550}
+#mallPilot small{margin-top:4px}
+#mallCover{display:block;margin:12px auto}
+#mallItems button{background:#f6f7f9;color:var(--ink);justify-content:flex-start;border-radius:10px}
+#mallPanel .close{font-size:22px}
+h1{letter-spacing:-.4px}
+.divider{border-left:1px solid var(--line);margin-left:8px;padding-left:16px;color:#65666b}
+.dev-body{width:min(1110px,94%);margin:0 auto;padding:34px 0 48px}
+.dev-title,.filters,.strategy form{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dev-title{justify-content:space-between;margin-bottom:22px}
+.dev-title h1{font-size:28px;letter-spacing:-1px}
+.filters{gap:6px;margin-bottom:16px}
+.filters button{padding:6px 12px;border-radius:24px;color:#64676b;font-size:13px}
+.filters button[aria-pressed=true]{background:var(--ink);color:white}
+.card{background:white;border:1px solid #e7e7e9;border-radius:20px;box-shadow:0 3px 12px #21233105;padding:22px;min-width:0}
+.dev-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(320px,1fr);align-items:start;gap:20px}
+.examples{display:grid;padding:9px}
+.examples button{align-items:flex-start;text-align:left;padding:19px 15px;gap:14px;line-height:1.7;border-radius:14px;justify-content:flex-start}
+.examples button:hover{background:#f6f7f9;color:inherit}
+.examples button[aria-pressed=true]{background:#edf6ff;color:var(--ink)}
+.examples b{color:var(--blue);min-width:34px;font:600 13px/1.85 ui-monospace,Consolas,monospace}
+.examples small{margin-top:6px}
+.exhibit{position:sticky;top:12px;display:grid;gap:14px}
+.exhibit img{display:block;object-fit:contain;width:100%;height:clamp(260px,43vh,520px);border-radius:7px}
+.exhibit small{text-align:center}
+.strategy{display:grid;gap:18px}
+.strategy .row{flex-wrap:wrap}
+.strategy input,.strategy select{width:auto;border:1px solid var(--line);border-radius:9px;padding:7px 32px 7px 10px}
+.strategy input{width:76px;padding:6px}
+.strategy textarea{font:14px/1.9 ui-monospace,Consolas,"Microsoft YaHei",sans-serif;padding:20px;height:40vh;background:#fafafb}
+.failure{color:#ac421c}
+@media(max-width:1000px){
+  .appbar{padding-inline:14px}#tabs{margin-left:6px}#tabs button,#evalLink{padding-inline:8px}
+}
+@media(max-width:760px){
+  .dev-grid{display:flex;flex-direction:column}.examples,.exhibit{width:100%}.examples{max-height:33vh;overflow:auto}
+  .dev-body{padding:20px 0}.dev-title h1{font-size:23px}.segment>*{padding:0 12px}
+  .divider{padding-left:9px;font-size:12px;margin:0}
+  .appbar{padding:0 10px;gap:3px}.brand{font-size:16px;gap:5px}
+  #shopLabel{padding-left:6px;margin:0}#shop{max-width:108px;text-overflow:ellipsis}
+  #tabs button,#evalLink{padding:0 5px}
+  .options button{gap:4px}.options i,.options svg{width:15px;height:15px}
+}
+@media(max-width:480px){
+  #tabs button{font-size:0;gap:0}#tabs button i{display:flex}
+  .appbar [data-open=settings].icon{display:none}
+  #tabs{margin:0}#shop{max-width:100px}
+}
+
+/* The local sample keeps the selected product readable on light backgrounds. */
+.sample.seasonal{color:#203c2e;background:radial-gradient(ellipse at 50% 53%,#fff 0%,#fcfcf3 48%,#eef1db)}
+.sample.seasonal:before{content:"";position:absolute;width:102cqw;aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,#f5f7d2,#d7e8ac);top:37%;left:-36%;transform:rotate(20deg)}
+.sample.seasonal:after{content:"";position:absolute;bottom:-41%;right:-40%;width:89cqw;aspect-ratio:1;background:#22573e;border-radius:50%}
+.sample.seasonal>strong{font:750 15cqw/1.2 "Microsoft YaHei",sans-serif;letter-spacing:.2cqw;transform:none;top:10%}
+.sample.seasonal>small{top:5%}
+.sample.seasonal>img{width:86%;height:51%;top:30%;mix-blend-mode:multiply;transform:rotate(-7deg);filter:none;z-index:1}
+.sample.seasonal>footer{color:white;right:5%;z-index:2;letter-spacing:.5cqw;font:600 2.8cqw/1.3 Arial,sans-serif}
+.pick span{margin-right:10px}
+#mallPanel .close{line-height:1}
+#taskProgress{padding:4px 0}
+#taskProgress .row{text-align:left}
+#taskProgress b{font-weight:550}
+#taskProgress time,#elapsed{white-space:nowrap;color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}
+/* Keep the poster's blend layers inside the scroll area, below the progress controls. */
+#scroll{isolation:isolate}
+#working{z-index:2;text-align:center;padding:18px;backdrop-filter:blur(7px);background:#f5f6f9e8}
+#working strong{font-size:17px}
+[data-background]{margin-top:8px;padding:6px 12px;border-radius:18px;background:var(--soft)}
+#working [data-background]{background:white;padding:9px 20px;box-shadow:0 1px 4px #1c304013}
+@media(min-width:931px) and (min-height:800px){
+  #choices{max-height:224px}
+}
